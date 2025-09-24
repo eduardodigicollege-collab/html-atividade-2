@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(181, 177, 222);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+.main{
+    text-align: center;
+background-color: rgba(255,255 ,255,0.60);
+width: 350px;
+height: 550px;
+border-radius: 10%;
+
+}
+
+.sub{
+    padding: 20px;
+}
+p{ padding-top: 40px;}
+img{border-radius: 10%;
+width: 100%;
+
+}
