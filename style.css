@@ -12,24 +12,24 @@ body{
     justify-content: center;
     align-items: center;
     height: 100vh;
-
-
 }
 
-    
-p{ padding-top: 10px;}
-img{border-radius: 10%;
-width: 100%;
+
+ p{ padding: 20px;
+font-size: small;
+}
+
+img{border-top-left-radius: 10%;
+    border-top-right-radius: 10%;
+    width: 100%;
 }
 
 .main{
-    text-align: center;
-    
+text-align: center;
 background-color: rgba(255,255 ,255,0.60);
 width: 350px;
 height: 550px;
 border-radius: 10%;
-
 }
 
 
@@ -37,40 +37,46 @@ border-radius: 10%;
 .produto{
 background-color: rgba(128, 128, 128, 0.35);
 display: flex;
-line-height: 65px;
+align-items: center;
 
+padding: 10px;
 margin: 25px;
 height: 70px;
 border-radius: 10px;
 margin-top: 45px;
-
 }
 
 
-
-.botao{
+.botao1{
     display: inline-block;
     border-radius: 6px;
     text-decoration: none;
     width: 75%;
     margin: 20px;
    line-height: 40px;
-    background-color: rgba(32, 15, 224, 0.75); color: white;
-    
+    background-color: rgba(32, 15, 224, 0.75); color: white;  
+}
+
+.botao2{
+    display: inline-block;
+    border-radius: 6px;
+    text-decoration: none;
+    width: 55%;
+    color: white;
+   line-height: 40px;
+   background-color: rgb(255, 0, 0, 0.45);
 }
 
 .icone{
     border-radius: 50%;
     background-color: white;
     margin-top: 10px;
+    margin-right: 10px;
     width: 50px;
     height: 50px;
-
 }
 
-.lado-lado{
-    justify-content: space-around 10px;
+.clique{
+    margin-left: 60px;
 }
-.lugar-final{
-    justify-content:flex-end;
-}
+
